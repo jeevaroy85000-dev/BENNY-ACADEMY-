@@ -89,3 +89,29 @@
 <script src="js/app.js"></script>
 </body>
 </html>
+
+<section class="courses" id="courses">
+  <span class="tag">BENNY LEARNING CENTER</span>
+  <h2>Explore Our Courses</h2>
+  <p>Choose your subject and start learning.</p>
+
+  <input
+    type="search"
+    id="courseSearch"
+    placeholder="Search courses..."
+  >
+
+  <select id="categoryFilter">
+    <option value="All">All Categories</option>
+    <option value="Programming">Programming</option>
+    <option value="Web Development">Web Development</option>
+    <option value="Computer">Computer</option>
+    <option value="Mathematics">Mathematics</option>
+    <option value="Science">Science</option>
+    <option value="Diploma">Diploma</option>
+  </select>
+
+  <div id="course-grid" class="course-grid"></div>
+  <p id="courseCount"></p>
+</section>
+

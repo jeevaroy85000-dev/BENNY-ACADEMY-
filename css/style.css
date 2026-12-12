@@ -179,3 +179,64 @@ footer small { color: #aeb8ce; }
   .hero-card { width: 100%; }
   .stats { gap: 15px; }
 }
+
+#courseSearch,
+#categoryFilter {
+  width: 100%;
+  max-width: 420px;
+  padding: 15px;
+  margin: 25px 8px 10px;
+  border: 1px solid #dce1ed;
+  border-radius: 10px;
+  background: white;
+  color: #17213c;
+  font-size: 15px;
+}
+
+.course {
+  transition: transform .2s, box-shadow .2s;
+}
+
+.course:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(16,26,53,.12);
+}
+
+.course .level {
+  display: inline-block;
+  background: #f5edda;
+  color: #8a6420;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin: 12px 0;
+}
+
+.course .course-meta {
+  color: #68728a;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.course .course-status {
+  display: inline-block;
+  padding: 9px 13px;
+  background: #101a35;
+  color: white;
+  border-radius: 7px;
+  font-size: 12px;
+}
+
+#courseCount {
+  margin-top: 25px;
+  color: #68728a;
+}
+
+@media(max-width: 600px) {
+  #courseSearch,
+  #categoryFilter {
+    max-width: 100%;
+    margin: 12px 0;
+  }
+}
+
